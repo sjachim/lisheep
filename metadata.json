@@ -1,0 +1,6 @@
+{
+  "name": "lisheep.org — Wilki i Owce",
+  "description": "Klasyczna gra planszowa Wilki i Owce na szachownicy w kultowym stylu i klimacie Lichess.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
